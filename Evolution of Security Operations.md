@@ -18,7 +18,7 @@ As organizations move from on-premises networks to hybrid and multi-cloud enviro
 ## The 3 Principles of Zero Trust
 
 1. **Verify Explicitly**
-   * Always authenticate and authorize based on all available data points—including user identity, location, device health, service/workload, data classification, and anomalies.
+   * Always authenticate and authorize based on all available data points, including user identity, location, device health, service/workload, data classification, and anomalies.
    * *Microsoft Stack Alignment:* Microsoft Entra ID Conditional Access, Identity Protection.
 2. **Use Least Privilege Access**
    * Limit user and workload access with Just-In-Time (JIT) and Just-Enough-Access (JEA), risk-based adaptive policies, and data protection.
